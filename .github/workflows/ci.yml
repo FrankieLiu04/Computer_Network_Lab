@@ -35,7 +35,7 @@ jobs:
 
       - name: Configure CMake
         working-directory: ${{ env.PROJECT_DIR }}
-        run: cmake -B build -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        run: cmake -B build -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 
       - name: Build
         working-directory: ${{ env.PROJECT_DIR }}
@@ -66,7 +66,7 @@ jobs:
 
       - name: Configure CMake
         working-directory: ${{ env.PROJECT_DIR }}
-        run: cmake -B build -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }}
+        run: cmake -B build -DCMAKE_BUILD_TYPE=${{ env.BUILD_TYPE }} -DCMAKE_POLICY_VERSION_MINIMUM=3.5
 
       - name: Build
         working-directory: ${{ env.PROJECT_DIR }}

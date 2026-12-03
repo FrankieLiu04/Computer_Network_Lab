@@ -32,6 +32,9 @@ include_directories(${CMAKE_SOURCE_DIR}/include)
 
 # FetchContent for downloading dependencies
 include(FetchContent)
+if(NOT DEFINED CMAKE_POLICY_VERSION_MINIMUM)
+    set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
+endif()
 
 # spdlog for logging
 FetchContent_Declare(
