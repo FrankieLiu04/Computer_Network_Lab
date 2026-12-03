@@ -31,9 +31,9 @@ docs/update-readme
 
 ```bash
 # After forking the repository
-git clone https://github.com/YOUR_USERNAME/Computer_Network_lab.git
-cd Computer_Network_lab
-git remote add upstream https://github.com/FrankieLiu04/Computer_Network_lab.git
+git clone https://github.com/YOUR_USERNAME/Computer_Network_Lab.git
+cd Computer_Network_Lab
+git remote add upstream https://github.com/FrankieLiu04/Computer_Network_Lab.git
 ```
 
 ### 2. Create a Feature Branch
@@ -116,7 +116,7 @@ ctest --output-on-failure
 
 ## 💬 Getting Help
 
-- Questions? Create an [Issue](https://github.com/FrankieLiu04/Computer_Network_lab/issues)
+- Questions? Create an [Issue](https://github.com/FrankieLiu04/Computer_Network_Lab/issues)
 - Want to discuss? Use the `question` label
 
 ## 📜 Code of Conduct

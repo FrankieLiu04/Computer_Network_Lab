@@ -31,9 +31,9 @@ docs/update-readme
 
 ```bash
 # Fork 本仓库后
-git clone https://github.com/你的用户名/Computer_Network_lab.git
-cd Computer_Network_lab
-git remote add upstream https://github.com/FrankieLiu04/Computer_Network_lab.git
+git clone https://github.com/你的用户名/Computer_Network_Lab.git
+cd Computer_Network_Lab
+git remote add upstream https://github.com/FrankieLiu04/Computer_Network_Lab.git
 ```
 
 ### 2. 创建功能分支
@@ -116,7 +116,7 @@ ctest --output-on-failure
 
 ## 💬 寻求帮助
 
-- 有问题？创建 [Issue](https://github.com/FrankieLiu04/Computer_Network_lab/issues)
+- 有问题？创建 [Issue](https://github.com/FrankieLiu04/Computer_Network_Lab/issues)
 - 想讨论？使用 Issue 的 `question` 标签
 
 ## 📜 行为准则

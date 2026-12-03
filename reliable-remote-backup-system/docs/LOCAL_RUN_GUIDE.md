@@ -17,7 +17,7 @@
 ### 步骤 1: 克隆项目
 
 ```bash
-cd Computer_Network_lab
+cd Computer_Network_Lab
 git clone <repository-url>
 cd reliable-remote-backup-system
 ```
